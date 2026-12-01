@@ -30,6 +30,8 @@ https://bridgemedia-hls.cdnvideo.ru/hls/live/6b06886190affe00013a80d2/playlist.m
 https://bridgemedia-hls.cdnvideo.ru/hls/live/6b06d16490affe00013a80d7/playlist.m3u8
 #EXTINF:-1 group-title="BRIDGE MEDIA",Bridge K-pop
 https://bridgemedia-hls.cdnvideo.ru/hls/live/6b06d29f90affe00013a80d8/playlist.m3u8
+#EXTINF:-1 group-title="BRIDGE MEDIA",Bridge Rap
+https://bridgemedia-hls.cdnvideo.ru/hls/live/6b0c0c90299dc6d3c0c52c1d/playlist.m3u8
 #EXTINF:-1 group-title="BRIDGE MEDIA",Верба
 https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d0f81d78600017e02c1/playlist.m3u8
 #EXTINF:-1 group-title="BRIDGE MEDIA",Мини Диско
